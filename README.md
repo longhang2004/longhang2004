@@ -35,6 +35,7 @@
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 #### **Databases & DevOps / Tools**
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -50,8 +51,10 @@
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
+| **✍️ Vietnamese Writing Skills** | Fact-preserving text editing toolset & AI Agent skills (`npx skills`) for natural Vietnamese prose. | Python, Vercel, Agent Skills, CLI |
+| **🗺️ WebGIS DTI+** | Spatial analysis web app visualizing Vietnam's Digital Transformation Index across economic regions. | React, Leaflet, Express, PostGIS |
 | **🛵 P2P Electric Motorbike Platform** | Platform for motor rentals, JWT auth, PayOS/MoMo payments, and scheduled rental jobs. | NestJS, PostgreSQL, React, Flutter |
-| **🎬 Movie Booking Microservice** | Distributed movie booking system handling high concurrency using Kafka event streaming. | Spring Boot, Kafka, PostgreSQL |
+| **🎬 Movie Booking Microservice** | Hands-on project exploring microservices architecture, Kafka event streaming, and service decoupling. | Spring Boot, Kafka, PostgreSQL |
 | **🌳 Cây Gia Phả (Kinship Resolver)** | Vietnamese family tree visualizer with regional relationship resolution & privacy controls. | React, Node.js, Graph Algorithms |
 
 ---
