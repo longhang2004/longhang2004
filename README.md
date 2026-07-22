@@ -20,7 +20,7 @@
 - 🎓 **Education**: Senior Computer Science student at **HCMUT** (Ho Chi Minh City University of Technology) – Class of 2026.
 - 💡 **Focus**: Early-career **Full-stack Developer**.
 - 🎯 **What I do**: I design & build scalable APIs, database architectures, microservices, and React/Next.js web applications.
-- 🌐 **Languages**: English (TOEIC 935 Listening & Reading) & Vietnamese (Native).
+- 🌐 **Languages**: English (TOEIC 935 L&R | 310 S&W) & Vietnamese (Native).
 
 ---
 
