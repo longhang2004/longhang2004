@@ -60,7 +60,7 @@
 
 <div align="center">
   <img height="185" src="https://github-readme-stats-eight-theta.vercel.app/api?username=longhang2004&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img height="185" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=longhang2004&theme=tokyonight" alt="Top Languages by Repo" />
+  <img height="185" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=longhang2004&layout=compact&theme=tokyonight&hide=html,css&langs_count=6" alt="Top Languages" />
 </div>
 
 <br/>
