@@ -59,14 +59,14 @@
 ### 📊 GitHub Statistics
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=longhang2004&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=longhang2004&layout=compact&theme=tokyonight&hide=html,css" />
+  <img height="185" src="https://github-readme-stats-eight-theta.vercel.app/api?username=longhang2004&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img height="185" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=longhang2004&layout=compact&theme=tokyonight&hide=html,css" alt="Top Languages" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img height="165rem" src="https://github-readme-streak-stats.herokuapp.com/?user=longhang2004&theme=tokyonight" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=longhang2004&theme=tokyonight" alt="Streak Stats" />
 </div>
 
 ---
