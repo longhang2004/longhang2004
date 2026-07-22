@@ -1,0 +1,76 @@
+# Hi there, I'm Hàng Nhựt Long! 👋
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Full-stack+Developer;Backend-First+Mindset;HCMUT+Computer+Science+'26" alt="Typing SVG" />
+</div>
+
+<p align="center">
+  <a href="mailto:nhutlong20112004@gmail.com">
+    <img src="https://img.shields.io/badge/Email-nhutlong20112004%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Badge"/>
+  </a>
+  <a href="https://github.com/longhang2004">
+    <img src="https://img.shields.io/badge/GitHub-longhang2004-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Badge"/>
+  </a>
+</p>
+
+---
+
+### 🚀 About Me
+
+- 🎓 **Education**: Senior Computer Science student at **HCMUT** (Ho Chi Minh City University of Technology) – Class of 2026.
+- 💡 **Focus**: Early-career **Full-stack Developer** with a strong **backend-first** point of view.
+- 🎯 **What I do**: I design & build scalable APIs, database architectures, microservices, and React/Next.js web applications.
+- 🌐 **Languages**: English (TOEIC 935 Listening & Reading) & Vietnamese (Native).
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+#### **Languages & Frameworks**
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+
+#### **Databases & DevOps / Tools**
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+
+---
+
+### 💻 Featured Projects
+
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| **🛵 P2P Electric Motorbike Platform** | Platform for motor rentals, JWT auth, PayOS/MoMo payments, and scheduled rental jobs. | NestJS, PostgreSQL, React, Flutter |
+| **🎬 Movie Booking Microservice** | Distributed movie booking system handling high concurrency using Kafka event streaming. | Spring Boot, Kafka, PostgreSQL |
+| **🌳 Cây Gia Phả (Kinship Resolver)** | Vietnamese family tree visualizer with regional relationship resolution & privacy controls. | React, Node.js, Graph Algorithms |
+
+---
+
+### 📊 GitHub Statistics
+
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=longhang2004&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=longhang2004&layout=compact&theme=tokyonight&hide=html,css" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img height="165rem" src="https://github-readme-streak-stats.herokuapp.com/?user=longhang2004&theme=tokyonight" />
+</div>
+
+---
+
+<div align="center">
+  <sub>Built with ❤️ by Hàng Nhựt Long</sub>
+</div>
