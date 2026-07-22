@@ -1,7 +1,7 @@
 # Hi there, I'm Hàng Nhựt Long! 👋
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Full-stack+Developer;Backend-First+Mindset;HCMUT+Computer+Science+'26" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Full-stack+Developer;HCMUT+Computer+Science+'26" alt="Typing SVG" />
 </div>
 
 <p align="center">
@@ -18,7 +18,7 @@
 ### 🚀 About Me
 
 - 🎓 **Education**: Senior Computer Science student at **HCMUT** (Ho Chi Minh City University of Technology) – Class of 2026.
-- 💡 **Focus**: Early-career **Full-stack Developer** with a strong **backend-first** point of view.
+- 💡 **Focus**: Early-career **Full-stack Developer**.
 - 🎯 **What I do**: I design & build scalable APIs, database architectures, microservices, and React/Next.js web applications.
 - 🌐 **Languages**: English (TOEIC 935 Listening & Reading) & Vietnamese (Native).
 
