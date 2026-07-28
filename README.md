@@ -57,7 +57,7 @@
 | **✍️ Vietnamese Writing Skills** | Fact-preserving text editing toolset & AI Agent skills (`npx skills`) for natural Vietnamese prose. | Python, Vercel, Agent Skills, CLI |
 | **🗺️ WebGIS DTI+** | Spatial analysis web app visualizing Vietnam's Digital Transformation Index across economic regions. | React, Leaflet, Express, PostGIS |
 | **🛵 P2P Electric Motorbike Platform** | Platform for motor rentals, JWT auth, PayOS/MoMo payments, and scheduled rental jobs. | NestJS, PostgreSQL, React, Flutter |
-| **🎬 Movie Booking Microservice** | Hands-on project exploring microservices architecture, Kafka event streaming, and service decoupling. | Spring Boot, Kafka, PostgreSQL |
+| **🤖 Tenvyr** | Framework-neutral execution control plane supervising Python, TypeScript & Java AI agent workflows. | TypeScript, Python, Java, Kafka, Docker |
 | **🌳 Cây Gia Phả (Kinship Resolver)** | Vietnamese family tree visualizer with regional relationship resolution & privacy controls. | React, Node.js, Graph Algorithms |
 
 ---
