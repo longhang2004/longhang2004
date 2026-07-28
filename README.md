@@ -58,7 +58,7 @@
 | **🗺️ WebGIS DTI+** | Spatial analysis web app visualizing Vietnam's Digital Transformation Index across economic regions. | React, Leaflet, Express, PostGIS |
 | **🛵 P2P Electric Motorbike Platform** | Platform for motor rentals, JWT auth, PayOS/MoMo payments, and scheduled rental jobs. | NestJS, PostgreSQL, React, Flutter |
 | **🤖 Tenvyr** | Framework-neutral execution control plane supervising Python, TypeScript & Java AI agent workflows. | TypeScript, Python, Java, Kafka, Docker |
-| **🌳 Cây Gia Phả (Kinship Resolver)** | Vietnamese family tree visualizer with regional relationship resolution & privacy controls. | React, Node.js, Graph Algorithms |
+| **🌳 Cây Gia Phả (Kinship Resolver)** | Vietnamese family tree visualizer with regional relationship resolution & privacy controls. | Java 21, Spring Boot, React, Next.js, PostgreSQL |
 
 ---
 
