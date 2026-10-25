@@ -1,10 +1,13 @@
 # Hi there, I'm Hàng Nhựt Long! 👋
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Full-stack+Developer;HCMUT+Computer+Science+'26" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Software+Engineer;Full-stack+Developer;HCMUT+Computer+Science+'26" alt="Typing SVG" />
 </div>
 
 <p align="center">
+  <a href="https://longhang2004.github.io/portfolio-website/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio Badge"/>
+  </a>
   <a href="mailto:nhutlong20112004@gmail.com">
     <img src="https://img.shields.io/badge/Email-nhutlong20112004%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Badge"/>
   </a>
@@ -14,16 +17,32 @@
   <a href="https://www.linkedin.com/in/longhang2004/">
     <img src="https://img.shields.io/badge/LinkedIn-Long_Hang-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
   </a>
+  <a href="https://www.upwork.com/freelancers/~01934565881601556b?mp_source=share">
+    <img src="https://img.shields.io/badge/Upwork-Profile-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork Badge"/>
+  </a>
 </p>
 
 ---
 
 ### 🚀 About Me
 
-- 🎓 **Education**: Senior Computer Science student at **HCMUT** (Ho Chi Minh City University of Technology) – K22 Cohort (Class of 2026).
-- 💡 **Focus**: Early-career **Full-stack Developer**.
-- 🎯 **What I do**: I design & build scalable APIs, database architectures, microservices, and React/Next.js web applications.
-- 🌐 **Languages**: English (TOEIC 935 L&R | 310 S&W) & Vietnamese (Native).
+- 💼 **Current role**: Software Engineer at **Lumin**, May 2025–Present.
+- 🎓 **Education**: Computer Science at **HCMUT** (Ho Chi Minh City University of Technology), **2022–2026**.
+- 💡 **Focus**: Web products built from interface to deployment.
+- 🎯 **What I do**: I build React and Next.js interfaces, Node.js/NestJS and Spring Boot APIs, SQL-backed features, and developer tools.
+- 🌐 **Languages**: English (TOEIC L&R 935 | S&W 310) & Vietnamese (Native).
+
+---
+
+### 💼 Experience
+
+**Software Engineer · Lumin | May 2025–Present**
+
+Web Optimization. Public marketing site and the form-template library.
+
+- Built marketing pages and shared site UI in Gatsby and Next.js, with Prismic, then continued that work on the consolidated Next.js app.
+- Maintained the template catalog in Strapi and Meilisearch, including indexing and production fixes when search results and pages got out of sync.
+- Shipped analytics and tag instrumentation, landing-page changes, upload monitoring, and mobile UI.
 
 ---
 
@@ -35,18 +54,19 @@
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-#### **Databases & DevOps / Tools**
+#### **Data, Testing & Delivery**
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 
 ---
 
@@ -54,11 +74,20 @@
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| **✍️ Vietnamese Writing Skills** | Fact-preserving text editing toolset & AI Agent skills (`npx skills`) for natural Vietnamese prose. | Python, Vercel, Agent Skills, CLI |
-| **🗺️ WebGIS DTI+** | Spatial analysis web app visualizing Vietnam's Digital Transformation Index across economic regions. | React, Leaflet, Express, PostGIS |
-| **🛵 P2P Electric Motorbike Platform** | Platform for motor rentals, JWT auth, PayOS/MoMo payments, and scheduled rental jobs. | NestJS, PostgreSQL, React, Flutter |
-| **🤖 Tenvyr** | Framework-neutral execution control plane supervising Python, TypeScript & Java AI agent workflows. | TypeScript, Python, Java, Kafka, Docker |
-| **[🌳 Cây Gia Phả (Kinship Resolver)](https://github.com/longhang2004/CayGiaPha)** | Vietnamese family tree visualizer with regional relationship resolution & privacy controls. | Java 21, Spring Boot, React, Next.js, PostgreSQL |
+| **[📦 StockPilot](https://github.com/longhang2004/StockPilot)** | Inventory and B2B order SaaS with tenant workspaces, team invitations, PostgreSQL RLS, and Stripe plan entitlements. [Try the shared demo](https://stock-pilot-web-five.vercel.app/). | Next.js 16, NestJS 11, Prisma 7, PostgreSQL, Stripe |
+| **[🤖 Tenvyr](https://github.com/longhang2004/Tenvyr)** | Self-hosted agent control plane with Planner/Worker/Verifier coordination, workspace leases, and runtime handoffs. Java/Go backend with SDKs for multiple languages. | Java 17, Go, PostgreSQL, TypeScript, Python, Kafka, Docker |
+| **[🌳 Cây Gia Phả](https://cay-gia-pha-six.vercel.app/)** | Vietnamese kinship resolution, multiple family trees, four collaboration roles, and living-person privacy controls. Active Next.js app; Java/Spring Boot reference backend. | Next.js 14, PostgreSQL, Drizzle, Java 21, Spring Boot |
+| **[🍽️ Savora Restaurant](https://github.com/longhang2004/savora-restaurant)** | Source code for restaurant booking and ordering with transactional table locks, server-validated checkout, and signed, idempotent PayOS webhooks. | Next.js 16, React 19, PostgreSQL, Drizzle ORM, PayOS |
+| **[🎬 Movie Booking Microservices](https://github.com/longhang2004/movie-booking-microservice)** | Local Spring Cloud learning lab with JWT/JWKS, Redis seat holds, a Kafka outbox payment saga, and a simulated payment gateway. | Java 17, Spring Boot, Spring Cloud, PostgreSQL, Redis, Kafka, Docker |
+| **[✍️ Vietnamese Writing Skills](https://github.com/longhang2004/vietnamese-humanizer)** | Four Vietnamese editing skills, a Python CLI, and a Next.js/FastAPI app for linting and rewrite workflows. | Python, Agent Skills, Next.js 16, FastAPI |
+| **[🧰 Antigravity Reliability Skills](https://github.com/longhang2004/antigravity-reliability-skills)** | Five P0 skills, Python guards, a transactional installer, and offline evaluations for agent workflows. IDE runtime hooks remain experimental. | Python, IDE Hooks, LLM Evals, Bash |
+| **[🔒 PromptGuard (AI DLP for ChatGPT)](https://github.com/longhang2004/ai-dlp-browser-extension)** | Chromium extension for on-device checks of sensitive data in ChatGPT prompts, with audit metadata that excludes prompt content. | TypeScript, Chromium MV3, React, Playwright |
+
+---
+
+### 📄 CVs
+
+[Full-Stack Developer](https://longhang2004.github.io/portfolio-website/assets/CV_HangNhutLong.pdf) · [Frontend Developer](https://longhang2004.github.io/portfolio-website/assets/CV_HangNhutLong_Frontend_Developer.pdf) · [Backend Developer](https://longhang2004.github.io/portfolio-website/assets/CV_HangNhutLong_Backend_Developer.pdf) · [Software Engineer](https://longhang2004.github.io/portfolio-website/assets/CV_HangNhutLong_Software_Engineer.pdf)
 
 ---
 
