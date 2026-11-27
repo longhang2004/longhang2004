@@ -16,7 +16,7 @@
 
 ### 🚀 About Me
 
-I’m a software engineer in Ho Chi Minh City. At **Lumin**, I work on the marketing site and form-template library. Outside of work, I’ve built a family tree app that shows what to call each relative in Vietnamese, and a checker for Vietnamese prose.
+I’m a software engineer in Ho Chi Minh City. At **Lumin**, I work on the marketing site and form-template library. On the side, I’ve built a [family tree app](https://cay-gia-pha-six.vercel.app/) that shows what to call each relative in Vietnamese and a [writing checker](https://vietnamese-humanizer-g1o9.vercel.app/check) for Vietnamese prose.
 
 I studied Computer Science at **HCMUT** (2022–2026). I speak Vietnamese and English (TOEIC L&R 935 | S&W 310).
 
@@ -63,9 +63,17 @@ I studied Computer Science at **HCMUT** (2022–2026). I speak Vietnamese and En
 | **[Tenvyr](https://github.com/longhang2004/Tenvyr)** | A Spring Boot service that queues code reviews, collects reports from a Java worker, and records human decisions. | [Case study](https://github.com/longhang2004/Tenvyr/blob/fe7854a49a607fa7c7219297a1f6edf3543cab74/docs/showcase/case-study.md) · Local showcase with mock findings |
 | **[Cây Gia Phả](https://github.com/longhang2004/CayGiaPha)** | A family tree app with regional Vietnamese kinship terms, four sharing roles, and privacy controls for living relatives. | [Live app](https://cay-gia-pha-six.vercel.app/) |
 | **[Vietnamese Writing Skills](https://github.com/longhang2004/vietnamese-humanizer)** | A web checker, a Python CLI, and four reusable Agent Skills for editing Vietnamese prose. I wrote 151 benchmark cases to test the editing workflow. | [Web checker](https://vietnamese-humanizer-g1o9.vercel.app/check) · [v0.7.0](https://github.com/longhang2004/vietnamese-humanizer/releases/tag/v0.7.0) |
-| **[Savora Restaurant](https://github.com/longhang2004/savora-restaurant)** | Booking and ordering with table locks to prevent double bookings, server-validated prices, and signed PayOS webhooks. | Source code |
-| **[Movie Booking Microservices](https://github.com/longhang2004/movie-booking-microservice)** | A Spring Cloud lab where I used Redis to hold seats and Kafka to coordinate simulated payments. | Local learning lab |
-| **[PromptGuard (AI DLP for ChatGPT)](https://github.com/longhang2004/ai-dlp-browser-extension)** | A Chromium extension that checks ChatGPT prompts for sensitive data on-device and keeps prompt text out of audit metadata. | ChatGPT adapter |
+
+<details>
+<summary>More projects</summary>
+
+| Project | What I built |
+| --- | --- |
+| **[Savora Restaurant](https://github.com/longhang2004/savora-restaurant)** | Booking and ordering with table locks to prevent double bookings, server-validated prices, and signed PayOS webhooks. |
+| **[Movie Booking Microservices](https://github.com/longhang2004/movie-booking-microservice)** | A Spring Cloud lab where I used Redis to hold seats and Kafka to coordinate simulated payments. |
+| **[PromptGuard (AI DLP for ChatGPT)](https://github.com/longhang2004/ai-dlp-browser-extension)** | A Chromium extension that checks ChatGPT prompts for sensitive data on-device and keeps prompt text out of audit metadata. |
+
+</details>
 
 ---
 
